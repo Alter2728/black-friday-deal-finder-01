@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday &amp; Cyber Monday deal finder</title>
+<meta name="description" content="Checked Black Friday and Cyber Monday deals with honest verdicts: product, store, sale price, usual price, discount, source and check time on every card.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday · Cyber Monday 2026</p>
+  <h1>Bargain Beacon</h1>
+  <p class="tagline">Real deals, checked by hand on Black Friday morning — each with its store, both prices, where the price was read, and an honest verdict on whether it is truly a bargain.</p>
+  <div id="summary" class="summary"></div>
+</header>
+
+<section class="controls" aria-label="Search and filter deals">
+  <label class="search-label">
+    <span>Search deals</span>
+    <input id="search" type="search" placeholder="Try “headphones”, “Ninja”, “TV”…" autocomplete="off">
+  </label>
+  <label>
+    <span>Category</span>
+    <select id="category"></select>
+  </label>
+  <label>
+    <span>Store</span>
+    <select id="store"></select>
+  </label>
+  <label>
+    <span>Discount</span>
+    <select id="band"></select>
+  </label>
+  <label>
+    <span>Sort by</span>
+    <select id="sort">
+      <option value="verdict">Best verdict first</option>
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-low">Price: low to high</option>
+      <option value="price-high">Price: high to low</option>
+    </select>
+  </label>
+</section>
+
+<p id="count-line" class="count-line"></p>
+<main id="deal-grid" class="grid"></main>
+
+<footer>
+  <p>How to read a verdict: <strong>New low</strong> means the source flagged a record price; <strong>Strong</strong> is a deep cut on a product that rarely drops this far; <strong>Good</strong> is a fair seasonal saving; <strong>Routine</strong> means this price comes back often; <strong>Inflated</strong> warns that the usual price is padded and the sale price is ordinary.</p>
+  <p>Every price was read on 27 November 2026 at the store page or deals source named on its card. Sale prices change and stock runs out — confirm the price at the store before buying.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
